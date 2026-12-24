@@ -518,9 +518,10 @@ export default function Product({ slug }) {
         </section>
       )}
 
-      {reviewCount > 0 && (
-        <section className="pd-card pd-reviews" id="reviews">
-          <h2>Ratings and reviews</h2>
+      {/* Shown on every product, after Similar products. */}
+      <section className="pd-card pd-reviews" id="reviews">
+        <h2>Ratings and reviews</h2>
+        {reviewCount > 0 ? (
           <div className="pd-review-sum">
             <b>
               {rating.toFixed(1)} <StarIcon />
@@ -529,6 +530,20 @@ export default function Product({ slug }) {
               {reviewCount} {reviewCount === 1 ? "review" : "reviews"}
             </span>
           </div>
+        ) : (
+          <div className="pd-review-empty">
+            <div className="pd-review-sum">
+              <b className="is-empty">
+                – <StarIcon />
+              </b>
+              <span>No reviews yet</span>
+            </div>
+            <p>Bought this piece? Tell us how it fits and feels, and we’ll add your review here.</p>
+            <a className="pd-outline-btn sm" href={waLink(`Hi Woven Whale, here is my review of the ${p.name}: `)} target="_blank" rel="noreferrer">
+              Share your review on WhatsApp
+            </a>
+          </div>
+        )}
           {reviews.length > 0 && (
             <>
               <div className="pd-review-head">
@@ -560,8 +575,7 @@ export default function Product({ slug }) {
               </div>
             </>
           )}
-        </section>
-      )}
+      </section>
 
       <div className="pd-bar">
         <div className="pd-bar-inner">

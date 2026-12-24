@@ -4365,3 +4365,21 @@ body:has(.pd-bar) footer {
 .pd-delivery .pd-services {
   margin: 0;
 }
+.pd-review-sum b.is-empty {
+  background: #c9c4ba;
+}
+.pd-review-empty {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+}
+.pd-review-empty p {
+  margin: 0;
+  color: var(--ink-2);
+  font-size: 0.93rem;
+}
+.pd-review-empty .pd-outline-btn.sm {
+  width: auto;
+  margin-top: 0;
+  padding: 0 22px;
+}
