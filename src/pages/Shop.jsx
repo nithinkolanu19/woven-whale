@@ -17,6 +17,22 @@ const pillGroups = [
 ];
 const pillLabel = { all: "Shop All", weaves: "All Weaves" };
 
+// One photo per category button: the first product of each category whose
+// photo isn't already used by an earlier button.
+function pillPhotos(slugs) {
+  const used = new Set();
+  return slugs
+    .map((slug) => {
+      const c = getCollection(slug);
+      if (!c) return null;
+      const list = inCollection(slug);
+      const p = list.find((x) => !used.has(x.slug)) || list[0];
+      if (p) used.add(p.slug);
+      return { slug, c, photo: p?.images[0]?.card };
+    })
+    .filter(Boolean);
+}
+
 function Title({ text }) {
   return <h1 className="shop-title">{text}</h1>;
 }
@@ -54,13 +70,12 @@ export default function Shop({ slug = "all" }) {
         <Title text={collection.title} />
         {pills && (
           <nav className="shop-pills" aria-label="Categories">
-            {pills.map((s) => {
-              const c = getCollection(s);
-              if (!c) return null;
+            {pillPhotos(pills).map(({ slug: s, c, photo }) => {
               const on = s === collection.slug;
               return (
                 <Link key={s} to={`/shop/${s}`} className={`shop-pill${on ? " is-on" : ""}`} aria-current={on ? "page" : undefined}>
-                  {pillLabel[s] || c.short || c.title} <small>{inCollection(s).length}</small>
+                  <span className="shop-pill-img">{photo && <img src={photo} alt="" loading="lazy" />}</span>
+                  <span className="shop-pill-name">{pillLabel[s] || c.short || c.title}</span>
                 </Link>
               );
             })}

@@ -2053,42 +2053,61 @@ body.is-mega-open .shop-head {
 }
 .shop-pills {
   display: flex;
-  flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
-  margin-top: 6px;
+  gap: 18px;
+  margin-top: 4px;
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 4px 4px 2px;
+}
+.shop-pills::-webkit-scrollbar {
+  display: none;
 }
 .shop-pill {
-  display: inline-flex;
-  align-items: baseline;
+  flex: none;
+  display: grid;
+  justify-items: center;
   gap: 8px;
-  padding: 11px 22px;
-  border: 1px solid #ddd8cf;
-  border-radius: 999px;
-  background: #fff;
   color: var(--ink-2);
-  font-size: 0.85rem;
-  font-weight: 500;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  transition: border-color 0.2s, background 0.2s, color 0.2s;
 }
-.shop-pill small {
-  font-size: 0.75rem;
-  letter-spacing: 0.04em;
-  color: var(--muted);
+.shop-pill-img {
+  display: block;
+  width: 72px;
+  height: 90px;
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--paper-2);
+  outline: 2px solid transparent;
+  outline-offset: 3px;
+  transition: outline-color 0.2s, transform 0.25s;
+}
+.shop-pill-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  display: block;
+}
+.shop-pill-name {
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+.shop-pill:hover .shop-pill-img {
+  transform: translateY(-2px);
 }
 .shop-pill:hover {
-  border-color: var(--ink);
   color: var(--ink);
 }
 .shop-pill.is-on {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: #fff;
+  color: var(--ink);
 }
-.shop-pill.is-on small {
-  color: rgba(255, 255, 255, 0.75);
+.shop-pill.is-on .shop-pill-img {
+  outline-color: var(--indigo);
+}
+.shop-pill.is-on .shop-pill-name {
+  font-weight: 700;
 }
 .shop-head + .toolbar {
   border-top: 0;
@@ -2111,20 +2130,28 @@ body.is-mega-open .shop-head {
     font-size: 0.7rem;
     letter-spacing: 0.16em;
   }
-  /* On phones the pills sit in a neat two-column grid so every one is in view. */
+  /* On phones the four photo buttons share one row. */
   .shop-pills {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 8px;
+    gap: 10px;
     width: 100%;
     max-width: 320px;
+    justify-content: space-between;
     margin-top: 0;
+    padding: 4px 4px 2px;
   }
   .shop-pill {
-    justify-content: center;
-    padding: 6px 8px;
-    font-size: 0.64rem;
-    letter-spacing: 0.08em;
+    flex: 1 1 0;
+    min-width: 66px;
+    gap: 6px;
+  }
+  .shop-pill-img {
+    width: 100%;
+    max-width: 60px;
+    height: auto;
+    aspect-ratio: 4 / 5;
+  }
+  .shop-pill-name {
+    font-size: 0.66rem;
     white-space: nowrap;
   }
 }
