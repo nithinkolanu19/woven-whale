@@ -538,3 +538,29 @@ export const checkout = {
     },
   ],
 };
+
+// "How it's made" panel on product pages, one per weave. A product shows the
+// panel for its weave (see weaveKey in src/pages/Product.jsx); other products
+// don't show it. Keep every line true for every product of that weave.
+export const weaveStories = {
+  ikat: {
+    title: "The pattern is in the yarn",
+    text: "A printed shirt starts as plain cloth, and the design is pressed on top. Ikat starts earlier. Bundles of yarn are tied and dyed by hand before they reach the loom, and the pattern appears only as the cloth is woven. The soft, feathered edges on every motif are the mark of that hand-tying.",
+    check: "Turn the shirt inside out. A print sits on one side; ikat shows on both, because the colour is in every thread.",
+  },
+  jamdani: {
+    title: "Every motif is woven in by hand",
+    text: "Jamdani motifs aren’t printed or stitched on. While the cloth is on the loom, the weaver lays an extra thread through the warp by hand, one motif and one row at a time. It is slow work, and it is why no two pieces are exactly alike.",
+    check: "Turn the cloth over. The motifs show on the back too, because they are part of the weave.",
+  },
+  kalamkari: {
+    title: "Drawn from an old art",
+    text: "Kalamkari takes its name from the kalam, the pen artisans have used for centuries to draw flowing motifs of vines, birds and stories onto cloth. Our Kalamkari pieces carry patterns inspired by that tradition, set on soft cotton for everyday wear.",
+    check: "Look closely at the motifs: the lines curve and vary the way a hand-drawn line does.",
+  },
+  zari: {
+    title: "The shine is woven in",
+    text: "Zari is a fine metallic thread woven into the cloth on the loom, the way it has been for festive Indian wear for generations. The sheen isn’t painted or glued on, so it stays part of the fabric wash after wash.",
+    check: "Turn it over: you’ll see the zari threads running through the back of the weave.",
+  },
+};

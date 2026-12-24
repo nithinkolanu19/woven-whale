@@ -3,7 +3,8 @@ import { allProducts, getProduct, inCollection } from "../lib/catalog.js";
 import { editableCollections, reloadContent } from "../lib/content.js";
 import { deleteProduct, saveCollection, saveProduct } from "../lib/api.js";
 import { readCount, sortSizes, startingStock, stockSummary, tone, withStock } from "./stock.js";
-import { AdminLink, Area, Badge, Card, Field, Icon, Modal, PageHeader, SaveBar, Text, Thumb, Toggle, move, useAdmin, useDirty, useUploader } from "./ui.jsx";
+import { SPEC_FIELDS } from "../lib/specs.js";
+import { AdminLink, Area, Badge, Card, Field, Icon, Modal, ObjectList, PageHeader, SaveBar, Text, Thumb, Toggle, move, useAdmin, useDirty, useUploader } from "./ui.jsx";
 
 const SHIRT_SIZES = ["S", "M", "L", "XL", "XXL", "3XL"];
 const WAIST_SIZES = ["30", "32", "34", "36", "38"];
@@ -28,7 +29,12 @@ const blank = () => ({
   colour: null,
   categories: [],
   images: [],
+  specs: {},
+  reviewList: [],
 });
+
+const SPEC_HINTS = { fabric: "100% cotton", weave: "Handwoven single ikat", pattern: "Small ivory dashes", fit: "Regular fit", collar: "Regular collar", sleeve: "Full sleeve", closure: "Button front", wash: "Hand-wash cold", madeIn: "India" };
+const blankReview = { name: "", rating: "5", size: "", date: "", text: "" };
 
 const memberOf = (slug) => editableCollections.filter((c) => inCollection(c.slug).some((p) => p.slug === slug)).map((c) => c.slug);
 
@@ -40,7 +46,7 @@ export default function ProductEditor({ slug }) {
   const [saved, setSaved] = useState(() => ({
     // One description box: older products also had a short summary, used only when the description is empty.
     product: existing
-      ? { ...structuredClone(existing), description: existing.description || existing.summary || "", summary: "", sizes: sortSizes(existing.sizes), stock: startingStock(existing) }
+      ? { specs: {}, reviewList: [], ...structuredClone(existing), description: existing.description || existing.summary || "", summary: "", sizes: sortSizes(existing.sizes), stock: startingStock(existing) }
       : blank(),
     sections: isNew ? [] : memberOf(slug),
   }));
@@ -91,7 +97,11 @@ export default function ProductEditor({ slug }) {
     }
     setSaving(true);
     try {
-      const product = withStock({ ...p, name: p.name.trim(), mrp: p.mrp || p.price, images: p.images.filter((im) => im.large).map((im) => ({ ...im, alt: p.name.trim() })) }, p.stock);
+      const reviewList = (p.reviewList || [])
+        .map((r) => ({ ...r, rating: String(Math.min(5, Math.max(1, Math.round(Number(r.rating) || 5)))) }))
+        .filter((r) => r.text.trim() || r.name.trim());
+      const specs = Object.fromEntries(Object.entries(p.specs || {}).filter(([, v]) => v?.trim()));
+      const product = withStock({ ...p, specs, reviewList, name: p.name.trim(), mrp: p.mrp || p.price, images: p.images.filter((im) => im.large).map((im) => ({ ...im, alt: p.name.trim() })) }, p.stock);
       await saveProduct(product);
       for (const c of editableCollections) {
         const was = saved.sections.includes(c.slug);
@@ -175,6 +185,32 @@ export default function ProductEditor({ slug }) {
                 <Area value={p.description} onChange={set("description")} rows={10} />
               </Field>
             </div>
+          </Card>
+
+          <Card title="Product details list" text="The two-column list under “Product details” on the product page. Leave a row empty to hide it. Weave and “Made in India” are filled in for you when empty.">
+            <div className="ad-grid">
+              {SPEC_FIELDS.map(([k, label]) => (
+                <Field key={k} label={label}>
+                  <Text value={p.specs?.[k] || ""} placeholder={`e.g. ${SPEC_HINTS[k]}`} onChange={(v) => setP((x) => ({ ...x, specs: { ...(x.specs || {}), [k]: v } }))} />
+                </Field>
+              ))}
+            </div>
+          </Card>
+
+          <Card title="Customer reviews" text="Shown under “Ratings and reviews” on the product page. Only add reviews customers actually wrote.">
+            <ObjectList
+              items={p.reviewList || []}
+              onChange={(v) => setP((x) => ({ ...x, reviewList: v }))}
+              blank={blankReview}
+              addLabel="Add review"
+              fields={[
+                { key: "name", label: "Customer name" },
+                { key: "rating", label: "Stars (1–5)" },
+                { key: "size", label: "Size bought" },
+                { key: "date", label: "Date", },
+                { key: "text", label: "Review", multiline: true },
+              ]}
+            />
           </Card>
 
           <Photos images={p.images} onChange={set("images")} name={p.name} />
