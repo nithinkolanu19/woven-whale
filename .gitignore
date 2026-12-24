@@ -1,3 +1,6 @@
 node_modules/
 dist/
 .vite/
+
+# Original 4K source videos (web copies live in public/videos/)
+videos/

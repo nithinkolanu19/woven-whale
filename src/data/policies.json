@@ -1,0 +1,943 @@
+{
+ "shipping-policy": {
+  "title": "Shipping Policy",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Shipping Policy"
+   },
+   {
+    "t": "p",
+    "x": "Last Updated: June 2026"
+   },
+   {
+    "t": "p",
+    "x": "At WovenWhale, we are committed to delivering your orders safely and efficiently. Please read our shipping policy carefully before placing an order."
+   },
+   {
+    "t": "h",
+    "x": "Order Processing"
+   },
+   {
+    "t": "li",
+    "x": "All orders are processed within 24–48 business hours after successful order confirmation."
+   },
+   {
+    "t": "li",
+    "x": "Orders placed on Sundays, public holidays, or during peak sale periods may require additional processing time."
+   },
+   {
+    "t": "li",
+    "x": "Once your order is shipped, you will receive tracking details via SMS, WhatsApp, or email."
+   },
+   {
+    "t": "h",
+    "x": "Shipping Timeline"
+   },
+   {
+    "t": "p",
+    "x": "Estimated delivery timelines are as follows:"
+   },
+   {
+    "t": "li",
+    "x": "Metro Cities: 3–5 Business Days"
+   },
+   {
+    "t": "li",
+    "x": "Tier 2 & Tier 3 Cities: 5–8 Business Days"
+   },
+   {
+    "t": "li",
+    "x": "Remote Locations: 7–10 Business Days"
+   },
+   {
+    "t": "p",
+    "x": "Please note that delivery timelines are estimates and may vary depending on courier operations and local conditions."
+   },
+   {
+    "t": "h",
+    "x": "Shipping Charges"
+   },
+   {
+    "t": "li",
+    "x": "Shipping charges, if applicable, will be displayed during checkout before payment."
+   },
+   {
+    "t": "li",
+    "x": "Promotional offers providing free shipping will be clearly mentioned on the website."
+   },
+   {
+    "t": "h",
+    "x": "Order Tracking"
+   },
+   {
+    "t": "p",
+    "x": "Once your order has been dispatched, tracking information will be shared with you. Customers can track their shipment directly through the courier partner’s tracking link."
+   },
+   {
+    "t": "h",
+    "x": "Delivery Delays"
+   },
+   {
+    "t": "p",
+    "x": "While we strive to deliver orders within the estimated timeline, delays may occur due to:"
+   },
+   {
+    "t": "li",
+    "x": "Weather conditions"
+   },
+   {
+    "t": "li",
+    "x": "Natural disasters"
+   },
+   {
+    "t": "li",
+    "x": "Public holidays"
+   },
+   {
+    "t": "li",
+    "x": "Courier network disruptions"
+   },
+   {
+    "t": "li",
+    "x": "Government restrictions"
+   },
+   {
+    "t": "li",
+    "x": "High order volumes during sale periods"
+   },
+   {
+    "t": "p",
+    "x": "WovenWhale shall not be held responsible for delays caused by third-party logistics providers."
+   },
+   {
+    "t": "h",
+    "x": "Incorrect Address"
+   },
+   {
+    "t": "p",
+    "x": "Customers are responsible for providing accurate shipping information."
+   },
+   {
+    "t": "p",
+    "x": "If an incorrect or incomplete address is provided and the shipment is returned to us, additional shipping charges may apply for re-dispatching the order."
+   },
+   {
+    "t": "h",
+    "x": "Failed Deliveries & RTO"
+   },
+   {
+    "t": "p",
+    "x": "If a customer is unavailable after multiple delivery attempts or refuses delivery, the order may be marked as Return-To-Origin (RTO)."
+   },
+   {
+    "t": "p",
+    "x": "For prepaid orders returned due to customer unavailability, a store credit may be issued after deducting applicable shipping and handling charges."
+   },
+   {
+    "t": "h",
+    "x": "Damaged Packages"
+   },
+   {
+    "t": "p",
+    "x": "If you receive a damaged package, please contact us within 24 hours of delivery along with clear photographs of:"
+   },
+   {
+    "t": "li",
+    "x": "Outer packaging"
+   },
+   {
+    "t": "li",
+    "x": "Shipping label"
+   },
+   {
+    "t": "li",
+    "x": "Product received"
+   },
+   {
+    "t": "p",
+    "x": "This helps us investigate and resolve the issue promptly."
+   },
+   {
+    "t": "h",
+    "x": "Contact Information"
+   },
+   {
+    "t": "p",
+    "x": "For any shipping-related queries, please contact:"
+   },
+   {
+    "t": "p",
+    "x": "Business Name: WovenWhale"
+   },
+   {
+    "t": "p",
+    "x": "Email: wovenwhaleclothing@gmail.com"
+   },
+   {
+    "t": "p",
+    "x": "Phone: +91 9666206022"
+   },
+   {
+    "t": "p",
+    "x": "Address:"
+   },
+   {
+    "t": "p",
+    "x": "SIRI NAGAR COLONY,\nLB NAGAR, SAROORNAGAR,\nHyderabad, Telangana – 500074"
+   },
+   {
+    "t": "p",
+    "x": "We appreciate your trust in WovenWhale and look forward to serving you."
+   }
+  ]
+ },
+ "return-exchange-policy": {
+  "title": "Exchange and Return Policy",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Exchange and Return Policy"
+   },
+   {
+    "t": "p",
+    "x": "Last Updated: November 2026"
+   },
+   {
+    "t": "p",
+    "x": "At WovenWhale, we strive to provide high-quality products and a seamless shopping experience. Please read our Return & Exchange Policy carefully before placing an order."
+   },
+   {
+    "t": "h",
+    "x": "Exchange Policy"
+   },
+   {
+    "t": "p",
+    "x": "We offer exchanges for eligible products subject to the following conditions."
+   },
+   {
+    "t": "h",
+    "x": "Eligibility for Exchange"
+   },
+   {
+    "t": "li",
+    "x": "Exchange requests must be raised within 3 days of delivery."
+   },
+   {
+    "t": "li",
+    "x": "The product must be unused, unwashed, unworn, and in its original condition."
+   },
+   {
+    "t": "li",
+    "x": "All original tags, labels, and packaging must be intact."
+   },
+   {
+    "t": "li",
+    "x": "Exchanges are subject to stock availability."
+   },
+   {
+    "t": "h",
+    "x": "How to Request an Exchange"
+   },
+   {
+    "t": "p",
+    "x": "To request an exchange, please submit the Exchange Request Form:"
+   },
+   {
+    "t": "p",
+    "x": "https://forms.gle/mf6HxVthRnRQ1tcf9"
+   },
+   {
+    "t": "p",
+    "x": "Please keep the following details ready while submitting your request:"
+   },
+   {
+    "t": "li",
+    "x": "Order Number"
+   },
+   {
+    "t": "li",
+    "x": "Registered Mobile Number"
+   },
+   {
+    "t": "li",
+    "x": "Reason for Exchange"
+   },
+   {
+    "t": "li",
+    "x": "Product Images (if required)"
+   },
+   {
+    "t": "p",
+    "x": "Our support team will review the request and contact you regarding the next steps."
+   },
+   {
+    "t": "h",
+    "x": "Exchange Shipping Charges"
+   },
+   {
+    "t": "li",
+    "x": "Customers are required to bear 50% of the logistics cost for exchange requests."
+   },
+   {
+    "t": "li",
+    "x": "The applicable exchange charge will be communicated before processing the exchange."
+   },
+   {
+    "t": "h",
+    "x": "Exchange Approval"
+   },
+   {
+    "t": "li",
+    "x": "Exchange requests are subject to verification and approval by the WovenWhale support team."
+   },
+   {
+    "t": "li",
+    "x": "Products received in used, washed, damaged, altered, or non-resalable condition will not be eligible for exchange."
+   },
+   {
+    "t": "h",
+    "x": "Return Policy"
+   },
+   {
+    "t": "p",
+    "x": "As a small independent fashion brand, we generally do not offer returns for reasons such as size preference, color preference, change of mind, or personal liking."
+   },
+   {
+    "t": "p",
+    "x": "Returns are accepted only in the following cases:"
+   },
+   {
+    "t": "li",
+    "x": "Wrong product delivered"
+   },
+   {
+    "t": "li",
+    "x": "Damaged product received"
+   },
+   {
+    "t": "li",
+    "x": "Manufacturing defect"
+   },
+   {
+    "t": "li",
+    "x": "Product substantially different from what was ordered"
+   },
+   {
+    "t": "h",
+    "x": "Return Request Timeline"
+   },
+   {
+    "t": "li",
+    "x": "Return requests for damaged, defective, or incorrect products must be raised within 3 days of delivery."
+   },
+   {
+    "t": "li",
+    "x": "Requests raised after 3 days may not be eligible for return or exchange approval."
+   },
+   {
+    "t": "h",
+    "x": "Condition of Returned Products"
+   },
+   {
+    "t": "p",
+    "x": "Returned products must:"
+   },
+   {
+    "t": "li",
+    "x": "Be unused and unwashed"
+   },
+   {
+    "t": "li",
+    "x": "Have original tags attached"
+   },
+   {
+    "t": "li",
+    "x": "Be returned in original packaging"
+   },
+   {
+    "t": "li",
+    "x": "Pass quality inspection upon receipt"
+   },
+   {
+    "t": "p",
+    "x": "Products failing quality checks may not be eligible for return approval."
+   },
+   {
+    "t": "h",
+    "x": "Store Credit & Coupon Policy"
+   },
+   {
+    "t": "p",
+    "x": "For approved return cases:"
+   },
+   {
+    "t": "li",
+    "x": "Refunds may be issued in the form of Store Credit or Coupon Code."
+   },
+   {
+    "t": "li",
+    "x": "A nominal processing and logistics deduction may apply before issuing the final store credit value."
+   },
+   {
+    "t": "li",
+    "x": "Store credits are non-transferable and cannot be converted into cash."
+   },
+   {
+    "t": "h",
+    "x": "Reverse Pickup"
+   },
+   {
+    "t": "li",
+    "x": "Reverse pickup availability depends on serviceability in the customer’s location."
+   },
+   {
+    "t": "li",
+    "x": "In locations where reverse pickup is unavailable, customers may be requested to self-ship the product."
+   },
+   {
+    "t": "h",
+    "x": "Non-Returnable Items"
+   },
+   {
+    "t": "p",
+    "x": "The following items are not eligible for return:"
+   },
+   {
+    "t": "li",
+    "x": "Used or washed products"
+   },
+   {
+    "t": "li",
+    "x": "Products without original tags"
+   },
+   {
+    "t": "li",
+    "x": "Products damaged after delivery"
+   },
+   {
+    "t": "li",
+    "x": "Products returned without prior approval"
+   },
+   {
+    "t": "li",
+    "x": "Clearance, sale, or promotional items (unless damaged or incorrect)"
+   },
+   {
+    "t": "h",
+    "x": "Refund Timeline"
+   },
+   {
+    "t": "p",
+    "x": "Where a monetary refund is approved:"
+   },
+   {
+    "t": "li",
+    "x": "Refunds are processed after the returned product is received and successfully inspected."
+   },
+   {
+    "t": "h",
+    "x": "Contact Us"
+   },
+   {
+    "t": "p",
+    "x": "For any return or exchange-related queries, please contact:"
+   },
+   {
+    "t": "p",
+    "x": "WovenWhale"
+   },
+   {
+    "t": "p",
+    "x": "Email: wovenwhaleclothing@gmail.com"
+   },
+   {
+    "t": "p",
+    "x": "Phone/Whatsapp: +91 8977717201"
+   },
+   {
+    "t": "p",
+    "x": "Address:"
+   },
+   {
+    "t": "p",
+    "x": "SIRI NAGAR COLONY\nLB NAGAR, SAROORNAGAR\nHyderabad, Telangana – 500074"
+   },
+   {
+    "t": "p",
+    "x": "By placing an order on WovenWhale, you acknowledge and agree to the terms of this Return & Exchange Policy."
+   }
+  ]
+ },
+ "terms-and-conditions": {
+  "title": "Terms and Conditions",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Terms and Conditions"
+   },
+   {
+    "t": "p",
+    "x": "Last Updated: June 2026"
+   },
+   {
+    "t": "p",
+    "x": "Welcome to WovenWhale. By accessing or using our website, you agree to be bound by the following Terms & Conditions. Please read them carefully before placing an order."
+   },
+   {
+    "t": "h",
+    "x": "1. General"
+   },
+   {
+    "t": "p",
+    "x": "These Terms & Conditions govern your use of the WovenWhale website and all purchases made through our platform."
+   },
+   {
+    "t": "p",
+    "x": "By using this website, you agree to comply with these terms and all applicable laws and regulations."
+   },
+   {
+    "t": "h",
+    "x": "2. Business Information"
+   },
+   {
+    "t": "p",
+    "x": "Business Name: WovenWhale"
+   },
+   {
+    "t": "p",
+    "x": "GSTIN: 36BUGPJ4605K1ZJ"
+   },
+   {
+    "t": "p",
+    "x": "Email: wovenwhaleclothing@gmail.com"
+   },
+   {
+    "t": "p",
+    "x": "Phone: +91 9666206022"
+   },
+   {
+    "t": "p",
+    "x": "Registered Address:\n\nSIRI NAGAR COLONY\nLB NAGAR, SAROORNAGAR\nHyderabad, Telangana – 500074"
+   },
+   {
+    "t": "h",
+    "x": "3. Product Information"
+   },
+   {
+    "t": "p",
+    "x": "We make every effort to display product colors, designs, fabrics, and details accurately."
+   },
+   {
+    "t": "p",
+    "x": "However:"
+   },
+   {
+    "t": "li",
+    "x": "Actual product colors may vary slightly due to screen settings and photography."
+   },
+   {
+    "t": "li",
+    "x": "Handmade and artisan-crafted products may have minor variations that are part of their unique character."
+   },
+   {
+    "t": "li",
+    "x": "Product images are for representation purposes only."
+   },
+   {
+    "t": "h",
+    "x": "4. Pricing"
+   },
+   {
+    "t": "li",
+    "x": "All prices displayed on the website are in Indian Rupees (INR)."
+   },
+   {
+    "t": "li",
+    "x": "Prices are subject to change without prior notice."
+   },
+   {
+    "t": "li",
+    "x": "We reserve the right to correct pricing errors or inaccuracies at any time."
+   },
+   {
+    "t": "li",
+    "x": "Applicable taxes will be charged as per prevailing laws."
+   },
+   {
+    "t": "h",
+    "x": "5. Orders"
+   },
+   {
+    "t": "li",
+    "x": "Orders are confirmed only after successful payment or order verification."
+   },
+   {
+    "t": "li",
+    "x": "WovenWhale reserves the right to cancel, refuse, or limit any order at its sole discretion."
+   },
+   {
+    "t": "li",
+    "x": "Orders suspected to be fraudulent, abusive, or intended for resale may be cancelled without prior notice."
+   },
+   {
+    "t": "h",
+    "x": "6. Cash on Delivery (COD)"
+   },
+   {
+    "t": "li",
+    "x": "COD may be available for selected locations and products."
+   },
+   {
+    "t": "li",
+    "x": "WovenWhale reserves the right to restrict or disable COD for specific customers, products, or regions."
+   },
+   {
+    "t": "li",
+    "x": "Repeated order refusals, failed deliveries, or Return-To-Origin (RTO) cases may result in COD restrictions for future orders."
+   },
+   {
+    "t": "h",
+    "x": "7. Shipping"
+   },
+   {
+    "t": "p",
+    "x": "Shipping timelines and policies are governed by our Shipping Policy page."
+   },
+   {
+    "t": "p",
+    "x": "Delivery dates are estimates and are not guaranteed."
+   },
+   {
+    "t": "p",
+    "x": "WovenWhale shall not be liable for delays caused by courier partners, weather conditions, government restrictions, or other circumstances beyond our control."
+   },
+   {
+    "t": "h",
+    "x": "8. Returns & Exchanges"
+   },
+   {
+    "t": "p",
+    "x": "Returns and exchanges are governed by our Return & Exchange Policy."
+   },
+   {
+    "t": "p",
+    "x": "Customers are encouraged to review the policy before making a purchase."
+   },
+   {
+    "t": "h",
+    "x": "9. Intellectual Property"
+   },
+   {
+    "t": "p",
+    "x": "All content on this website, including:"
+   },
+   {
+    "t": "li",
+    "x": "Logos"
+   },
+   {
+    "t": "li",
+    "x": "Brand names"
+   },
+   {
+    "t": "li",
+    "x": "Product images"
+   },
+   {
+    "t": "li",
+    "x": "Designs"
+   },
+   {
+    "t": "li",
+    "x": "Graphics"
+   },
+   {
+    "t": "li",
+    "x": "Text"
+   },
+   {
+    "t": "li",
+    "x": "Videos"
+   },
+   {
+    "t": "p",
+    "x": "are the property of WovenWhale and may not be copied, reproduced, distributed, or used without prior written permission."
+   },
+   {
+    "t": "h",
+    "x": "10. User Conduct"
+   },
+   {
+    "t": "p",
+    "x": "Users agree not to:"
+   },
+   {
+    "t": "li",
+    "x": "Use the website for unlawful purposes."
+   },
+   {
+    "t": "li",
+    "x": "Interfere with website operations or security."
+   },
+   {
+    "t": "li",
+    "x": "Submit false, misleading, or fraudulent information."
+   },
+   {
+    "t": "li",
+    "x": "Attempt unauthorized access to website systems."
+   },
+   {
+    "t": "h",
+    "x": "11. Limitation of Liability"
+   },
+   {
+    "t": "p",
+    "x": "To the maximum extent permitted by law:"
+   },
+   {
+    "t": "li",
+    "x": "WovenWhale shall not be liable for indirect, incidental, special, or consequential damages."
+   },
+   {
+    "t": "li",
+    "x": "Our liability shall not exceed the value of the product purchased."
+   },
+   {
+    "t": "h",
+    "x": "12. Third-Party Services"
+   },
+   {
+    "t": "p",
+    "x": "Our website may contain links to third-party websites, payment gateways, logistics providers, or external services."
+   },
+   {
+    "t": "p",
+    "x": "WovenWhale is not responsible for the content, policies, or practices of third-party platforms."
+   },
+   {
+    "t": "h",
+    "x": "13. Privacy"
+   },
+   {
+    "t": "p",
+    "x": "Customer information is handled in accordance with our Privacy Policy."
+   },
+   {
+    "t": "p",
+    "x": "By using our website, you consent to the collection and use of information as described therein."
+   },
+   {
+    "t": "h",
+    "x": "14. Changes to Terms"
+   },
+   {
+    "t": "p",
+    "x": "WovenWhale reserves the right to modify these Terms & Conditions at any time without prior notice."
+   },
+   {
+    "t": "p",
+    "x": "Updated terms will be posted on this page and become effective immediately upon publication."
+   },
+   {
+    "t": "h",
+    "x": "15. Governing Law"
+   },
+   {
+    "t": "p",
+    "x": "These Terms & Conditions shall be governed by and interpreted in accordance with the laws of India."
+   },
+   {
+    "t": "p",
+    "x": "Any disputes arising from the use of this website shall be subject to the exclusive jurisdiction of the courts of Hyderabad, Telangana."
+   },
+   {
+    "t": "h",
+    "x": "Contact Us"
+   },
+   {
+    "t": "p",
+    "x": "For any questions regarding these Terms & Conditions, please contact:"
+   },
+   {
+    "t": "p",
+    "x": "Email: wovenwhaleclothing@gmail.com"
+   },
+   {
+    "t": "p",
+    "x": "Phone: +91 9666206022"
+   }
+  ]
+ },
+ "privacy-policy": {
+  "title": "Privacy Policy",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Who we are"
+   },
+   {
+    "t": "p",
+    "x": "Our website address is: http://wovenwhale.com."
+   },
+   {
+    "t": "h",
+    "x": "What personal data we collect and why we collect it"
+   },
+   {
+    "t": "h",
+    "x": "Comments"
+   },
+   {
+    "t": "p",
+    "x": "When visitors leave comments on the site we collect the data shown in the comments form, and also the visitor’s IP address and browser user agent string to help spam detection."
+   },
+   {
+    "t": "p",
+    "x": "An anonymised string created from your email address (also called a hash) may be provided to the Gravatar service to see if you are using it. The Gravatar service Privacy Policy is available here: https://automattic.com/privacy/. After approval of your comment, your profile picture is visible to the public in the context of your comment."
+   },
+   {
+    "t": "h",
+    "x": "Media"
+   },
+   {
+    "t": "p",
+    "x": "If you upload images to the website, you should avoid uploading images with embedded location data (EXIF GPS) included. Visitors to the website can download and extract any location data from images on the website."
+   },
+   {
+    "t": "h",
+    "x": "Contact forms"
+   },
+   {
+    "t": "h",
+    "x": "Cookies"
+   },
+   {
+    "t": "p",
+    "x": "If you leave a comment on our site you may opt in to saving your name, email address and website in cookies. These are for your convenience so that you do not have to fill in your details again when you leave another comment. These cookies will last for one year."
+   },
+   {
+    "t": "p",
+    "x": "If you visit our login page, we will set a temporary cookie to determine if your browser accepts cookies. This cookie contains no personal data and is discarded when you close your browser."
+   },
+   {
+    "t": "p",
+    "x": "When you log in, we will also set up several cookies to save your login information and your screen display choices. Login cookies last for two days, and screen options cookies last for a year. If you select “Remember Me”, your login will persist for two weeks. If you log out of your account, the login cookies will be removed."
+   },
+   {
+    "t": "p",
+    "x": "If you edit or publish an article, an additional cookie will be saved in your browser. This cookie includes no personal data and simply indicates the post ID of the article you just edited. It expires after 1 day."
+   },
+   {
+    "t": "h",
+    "x": "Embedded content from other websites"
+   },
+   {
+    "t": "p",
+    "x": "Articles on this site may include embedded content (e.g. videos, images, articles, etc.). Embedded content from other websites behaves in the exact same way as if the visitor has visited the other website."
+   },
+   {
+    "t": "p",
+    "x": "These websites may collect data about you, use cookies, embed additional third-party tracking, and monitor your interaction with that embedded content, including tracking your interaction with the embedded content if you have an account and are logged in to that website."
+   },
+   {
+    "t": "h",
+    "x": "Analytics"
+   },
+   {
+    "t": "h",
+    "x": "Who we share your data with"
+   },
+   {
+    "t": "h",
+    "x": "How long we retain your data"
+   },
+   {
+    "t": "p",
+    "x": "If you leave a comment, the comment and its metadata are retained indefinitely. This is so we can recognise and approve any follow-up comments automatically instead of holding them in a moderation queue."
+   },
+   {
+    "t": "p",
+    "x": "For users that register on our website (if any), we also store the personal information they provide in their user profile. All users can see, edit, or delete their personal information at any time (except they cannot change their username). Website administrators can also see and edit that information."
+   },
+   {
+    "t": "h",
+    "x": "What rights you have over your data"
+   },
+   {
+    "t": "p",
+    "x": "If you have an account on this site, or have left comments, you can request to receive an exported file of the personal data we hold about you, including any data you have provided to us. You can also request that we erase any personal data we hold about you. This does not include any data we are obliged to keep for administrative, legal, or security purposes."
+   },
+   {
+    "t": "h",
+    "x": "Where we send your data"
+   },
+   {
+    "t": "p",
+    "x": "Visitor comments may be checked through an automated spam detection service."
+   }
+  ]
+ },
+ "contact": {
+  "title": "Contact Us",
+  "blocks": [
+   {
+    "t": "h",
+    "x": "Contact Us"
+   },
+   {
+    "t": "p",
+    "x": "Thank you for visiting WovenWhale."
+   },
+   {
+    "t": "p",
+    "x": "For any questions regarding orders, products, exchanges, returns, collaborations, or support, please feel free to contact us."
+   },
+   {
+    "t": "p",
+    "x": "Business Details"
+   },
+   {
+    "t": "p",
+    "x": "Legal Name:\nJILLA NIKHIL KUMAR"
+   },
+   {
+    "t": "p",
+    "x": "Trade Name:\nWovenWhale"
+   },
+   {
+    "t": "p",
+    "x": "GSTIN:\n36BUGPJ4605K1ZJ"
+   },
+   {
+    "t": "p",
+    "x": "Registered Address:\nH.NO 11-14-436/2, \nSIRI NAGAR COLONY, LB NAGAR, SAROORNAGAR, \nHyderabad, Telangana, 500074"
+   },
+   {
+    "t": "p",
+    "x": "Email:\nwovenwhaleclothing@gmail.com"
+   },
+   {
+    "t": "p",
+    "x": "Phone:\n+91 8977717201"
+   },
+   {
+    "t": "p",
+    "x": "Customer Support Hours:\nMonday to Saturday\n10:00 AM – 6:00 PM IST"
+   },
+   {
+    "t": "p",
+    "x": "We strive to respond to all customer queries within 24 business hours."
+   },
+   {
+    "t": "h",
+    "x": "Need help with your order?"
+   },
+   {
+    "t": "p",
+    "x": "Please submit the form below, and our team will reach out to assist you."
+   }
+  ]
+ }
+}
