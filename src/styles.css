@@ -3965,8 +3965,7 @@ textarea.checkout-input {
   cursor: default;
 }
 /* Room under the footer so the bar never covers it. */
-body:has(.pd-bar) .footer,
-body:has(.pd-bar) footer {
+body:has(.pd-bar) .footer {
   padding-bottom: 90px;
 }
 

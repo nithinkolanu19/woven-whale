@@ -567,7 +567,12 @@ export default function Product({ slug }) {
                     <p>{r.text}</p>
                     {r.name && (
                       <footer>
-                        <span aria-hidden="true">✓</span> {r.name}
+                        {r.verified && (
+                          <span title="Verified buyer" aria-label="Verified buyer">
+                            ✓
+                          </span>
+                        )}{" "}
+                        {r.name}
                       </footer>
                     )}
                   </article>

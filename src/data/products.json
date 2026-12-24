@@ -2500,7 +2500,17 @@
     "alt": "White Linen Blend Mandarin Collar Shirt"
    }
   ],
-  "url": "https://wovenwhale.com/shop/white-linen-blend-mandarin-collar-shirt/"
+  "url": "https://wovenwhale.com/shop/white-linen-blend-mandarin-collar-shirt/",
+  "reviewList": [
+   {
+    "name": "Akhil",
+    "rating": "5",
+    "size": "",
+    "date": "10 May 2026",
+    "text": "Just perfect",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 8497,
@@ -2549,7 +2559,17 @@
     "alt": "Maroon Linen Blend Mandarin Collar Shirt"
    }
   ],
-  "url": "https://wovenwhale.com/shop/maroon-linen-mandarin-collar-shirt/"
+  "url": "https://wovenwhale.com/shop/maroon-linen-mandarin-collar-shirt/",
+  "reviewList": [
+   {
+    "name": "Snehashis",
+    "rating": "5",
+    "size": "",
+    "date": "10 May 2026",
+    "text": "♥️",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 8507,
@@ -2603,7 +2623,17 @@
     "alt": "Mint Blue Linen Blend Mandarin Collar Shirt"
    }
   ],
-  "url": "https://wovenwhale.com/shop/green-linen-blend-mandarin-collar-shirt/"
+  "url": "https://wovenwhale.com/shop/green-linen-blend-mandarin-collar-shirt/",
+  "reviewList": [
+   {
+    "name": "Rohan",
+    "rating": "5",
+    "size": "",
+    "date": "10 May 2026",
+    "text": "the color and fabric are perfect, exactly what I needed.",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 8154,
@@ -2646,7 +2676,17 @@
     "alt": "Classic Paisley"
    }
   ],
-  "url": "https://wovenwhale.com/shop/classic-paisley/"
+  "url": "https://wovenwhale.com/shop/classic-paisley/",
+  "reviewList": [
+   {
+    "name": "Naveen bhutani",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Good - but colour bit light",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 8071,
@@ -2699,7 +2739,25 @@
     "alt": "White Kantha Thread Short Kurta"
    }
   ],
-  "url": "https://wovenwhale.com/shop/white-kantha-thread-short-kurta/"
+  "url": "https://wovenwhale.com/shop/white-kantha-thread-short-kurta/",
+  "reviewList": [
+   {
+    "name": "Snehith",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Super",
+    "verified": false
+   },
+   {
+    "name": "Akash",
+    "rating": "5",
+    "size": "",
+    "date": "12 May 2026",
+    "text": "Loved the product,  got as expected",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 8059,
@@ -2746,7 +2804,25 @@
     "alt": "Grey Canvas Printed Kurta"
    }
   ],
-  "url": "https://wovenwhale.com/shop/grey-canvas-printed-kurta/"
+  "url": "https://wovenwhale.com/shop/grey-canvas-printed-kurta/",
+  "reviewList": [
+   {
+    "name": "Arnabab anbu",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "They asked for review - here we go - loved the product 5✨",
+    "verified": false
+   },
+   {
+    "name": "Kartik",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Loved the print",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 8048,
@@ -2798,7 +2874,25 @@
     "alt": "Peach Noor Mirror Work Kurta"
    }
   ],
-  "url": "https://wovenwhale.com/shop/peach-noor-mirror-work-kurta/"
+  "url": "https://wovenwhale.com/shop/peach-noor-mirror-work-kurta/",
+  "reviewList": [
+   {
+    "name": "Ashish reddy",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Just received - can’t believe liked it",
+    "verified": false
+   },
+   {
+    "name": "Nikhil kumar",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "At this price point - just awesome",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 8033,
@@ -2845,7 +2939,25 @@
     "alt": "Sage Mirror Embroidered Kurta"
    }
   ],
-  "url": "https://wovenwhale.com/shop/sage-mirror-embroidered-kurta/"
+  "url": "https://wovenwhale.com/shop/sage-mirror-embroidered-kurta/",
+  "reviewList": [
+   {
+    "name": "Anonymous",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Good",
+    "verified": false
+   },
+   {
+    "name": "Anonymous",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Very nice",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 7693,
@@ -3039,7 +3151,17 @@
     "alt": "Pattachitra Red Artisan Printed Shirt"
    }
   ],
-  "url": "https://wovenwhale.com/shop/pattachitra-red/"
+  "url": "https://wovenwhale.com/shop/pattachitra-red/",
+  "reviewList": [
+   {
+    "name": "Rahul yadav",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Perfect fit and value",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 7385,
@@ -3089,7 +3211,17 @@
     "alt": "Ebony Black Printed Shirt"
    }
   ],
-  "url": "https://wovenwhale.com/shop/ebony-black/"
+  "url": "https://wovenwhale.com/shop/ebony-black/",
+  "reviewList": [
+   {
+    "name": "Syed Ramiz",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Nice material at such good price. Thank you",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 7381,
@@ -3139,7 +3271,17 @@
     "alt": "Flora Blue Printed Shirt"
    }
   ],
-  "url": "https://wovenwhale.com/shop/flora-blue/"
+  "url": "https://wovenwhale.com/shop/flora-blue/",
+  "reviewList": [
+   {
+    "name": "Ahmed.",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Package received properly on time. Perfect fit",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 7379,
@@ -3195,7 +3337,17 @@
     "alt": "Abstract Blue Printed Shirt"
    }
   ],
-  "url": "https://wovenwhale.com/shop/abstract-blue/"
+  "url": "https://wovenwhale.com/shop/abstract-blue/",
+  "reviewList": [
+   {
+    "name": "Shubham",
+    "rating": "5",
+    "size": "",
+    "date": "13 May 2026",
+    "text": "Gifted my brother, he loved the shirt",
+    "verified": false
+   }
+  ]
  },
  {
   "id": 7354,
