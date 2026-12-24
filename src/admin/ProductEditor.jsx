@@ -197,7 +197,7 @@ export default function ProductEditor({ slug }) {
             </div>
           </Card>
 
-          <Card title="Customer reviews" text="Shown under “Ratings and reviews” on the product page. Only add reviews customers actually wrote.">
+          <Card title="Customer reviews" text="Shown under “Ratings and reviews” on the product page. Only add reviews customers actually wrote. All reviews are also on the Reviews page.">
             <ObjectList
               items={p.reviewList || []}
               onChange={(v) => setP((x) => ({ ...x, reviewList: v }))}

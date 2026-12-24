@@ -144,7 +144,7 @@ export default function Product({ slug }) {
   const fit = specs.find(([k]) => k.toLowerCase() === "fit")?.[1];
   const story = weaveStories[weaveKey(p)];
   // Written reviews come from the admin; older products may only have a count.
-  const reviews = (p.reviewList || []).filter((r) => r.text?.trim() || r.name?.trim());
+  const reviews = (p.reviewList || []).filter((r) => !r.hidden && (r.text?.trim() || r.name?.trim()));
   const reviewCount = reviews.length || p.reviews || 0;
   const rating = reviews.length ? reviews.reduce((n, r) => n + (Number(r.rating) || 0), 0) / reviews.length : p.rating || 0;
   const offers = checkout.coupons.map(normalise).filter((c) => c.showAtCheckout && couponStatus(c) === "live");

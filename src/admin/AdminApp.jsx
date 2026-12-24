@@ -14,6 +14,7 @@ import Products from "./Products.jsx";
 import ProductEditor from "./ProductEditor.jsx";
 import AddToSection from "./AddToSection.jsx";
 import Coupons from "./Coupons.jsx";
+import Reviews from "./Reviews.jsx";
 import "./admin.css";
 
 
@@ -123,6 +124,7 @@ function Portal({ parts, session, onSignOut }) {
   else if (section === "topbar") page = <TopBarEditor />;
   else if (section === "colours") page = <ColourEditor />;
   else if (section === "coupons") page = <Coupons />;
+  else if (section === "reviews") page = <Reviews />;
   else if (section === "products" && !id) page = <Products key={window.location.hash} />;
   else if (section === "collections" && parts[2] === "add" && findSection(id)) page = <AddToSection key={id} slug={id} />;
   else if (section === "stock") page = <Products key="stock" />; // old Stock page links land on Products
@@ -193,6 +195,9 @@ function Portal({ parts, session, onSignOut }) {
             <p className="ad-nav-group">Catalogue</p>
             <NavLink to="/admin/products" icon={Icon.shirt}>
               Products
+            </NavLink>
+            <NavLink to="/admin/reviews" icon={Icon.star}>
+              Reviews
             </NavLink>
             <p className="ad-nav-group">Sales</p>
             <NavLink to="/admin/coupons" icon={Icon.tag}>
