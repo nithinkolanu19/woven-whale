@@ -404,7 +404,7 @@ export default function Home() {
       <ProductRail
         title={
           <>
-            <span className="serif accent">Fresh</span>
+            <span className="serif accent">Fresh</span>{" "}
             <br />
             Off the Loom
           </>
@@ -417,9 +417,9 @@ export default function Home() {
       <ProductRail
         title={
           <>
-            Most
+            Most{" "}
             <br />
-            <span className="serif accent">Loved</span>
+            <span className="serif accent">Loved</span>{" "}
             <br />
             Designs
           </>

@@ -1875,7 +1875,7 @@ p {
 }
 .footer-top {
   display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
+  grid-template-columns: 1.4fr 1fr 1fr 1fr;
   gap: 48px;
   max-width: 1440px;
   margin: 0 auto;
@@ -1945,21 +1945,53 @@ p {
   background: #fff;
 }
 .footer-h {
-  font-size: 13px;
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.2em;
-  color: rgba(255, 255, 255, 0.4);
+  letter-spacing: 0.01em;
+  color: #c8d4b4;
 }
 .footer-list {
   display: grid;
-  gap: 12px;
+  gap: 16px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.1rem;
+  font-weight: 400;
+  color: #d6dcc8;
+}
+.footer-socials-h {
+  margin-top: 40px;
+}
+.footer-socials {
+  display: flex;
+  gap: 14px;
   margin: 20px 0 0;
   padding: 0;
   list-style: none;
-  font-weight: 300;
+}
+.footer-socials a {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50%;
+  color: #d6dcc8;
+  transition: border-color 0.3s, color 0.3s;
+}
+.footer-socials a:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #fff;
+}
+.footer-bottom a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 .footer-mark {
-  max-width: 1440px;
   margin: 0 auto;
   padding: 0 30px;
   font-size: 14vw;
@@ -1967,6 +1999,7 @@ p {
   line-height: 0.85;
   letter-spacing: -0.05em;
   white-space: nowrap;
+  text-align: center;
   color: rgba(255, 255, 255, 0.07);
   user-select: none;
 }
@@ -1978,10 +2011,28 @@ p {
   font-weight: 300;
   color: rgba(255, 255, 255, 0.4);
 }
+@media (min-width: 768px) and (max-width: 1100px) {
+  .footer-top {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .footer-top > :first-child {
+    grid-column: 1 / -1;
+  }
+}
 @media (max-width: 767px) {
   .footer-top {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px 24px;
     padding: 80px 20px 40px;
+  }
+  .footer-top > :first-child {
+    grid-column: 1 / -1;
+  }
+  .footer-h {
+    font-size: 1.1rem;
+  }
+  .footer-list {
+    font-size: 1rem;
   }
   .footer-logo {
     height: 40px;
@@ -1991,7 +2042,7 @@ p {
   }
   .footer-mark {
     padding: 0 20px;
-    font-size: 17vw;
+    font-size: 16vw;
   }
 }
 

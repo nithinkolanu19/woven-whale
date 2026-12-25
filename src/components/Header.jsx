@@ -137,7 +137,9 @@ export default function Header({ path, overlay }) {
       <div className={`drawer-scrim${mobileOpen ? " is-open" : ""}`} onClick={() => setMobileOpen(false)} />
       <aside className={`mobile-menu${mobileOpen ? " is-open" : ""}`} aria-hidden={!mobileOpen} aria-label="Menu">
         <div className="drawer-head">
-          <img src={logo} alt="Woven Whale" className="drawer-logo" />
+          <Link to="/" aria-label="Woven Whale home" onClick={() => setMobileOpen(false)}>
+            <img src={logo} alt="Woven Whale" className="drawer-logo" />
+          </Link>
           <button type="button" className="icon-btn" aria-label="Close menu" onClick={() => setMobileOpen(false)}>
             <CloseIcon />
           </button>
