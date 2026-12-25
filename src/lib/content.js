@@ -5,6 +5,10 @@ import { loadContent } from "./api.js";
 import { colourFamilies } from "../data/colours.js";
 import { refreshCatalog } from "./catalog.js";
 
+// Reviews that ship with the site, kept before saved content replaces the
+// product list, so a copy saved before they were added still shows them.
+const bundledReviews = new Map(rawProducts.filter((p) => p.reviewList?.length).map((p) => [p.slug, structuredClone(p.reviewList)]));
+
 // The storefront sections the admin can curate.
 export const editableCollections = [
   { slug: "new-arrivals", label: "New Arrivals", where: "The “New In” row on the home page (first 12) and the New Arrivals page." },
@@ -35,7 +39,8 @@ const replaceObject = (target, next) => {
 
 export function applyContent(doc) {
   if (!doc) return;
-  rawProducts.splice(0, rawProducts.length, ...structuredClone(doc.products));
+  const saved = structuredClone(doc.products).map((p) => (p.reviewList === undefined && bundledReviews.has(p.slug) ? { ...p, reviewList: structuredClone(bundledReviews.get(p.slug)) } : p));
+  rawProducts.splice(0, rawProducts.length, ...saved);
   if (doc.about) replaceObject(about, doc.about);
   if (doc.aboutImages) replaceObject(aboutImages, doc.aboutImages);
   if (doc.heroSlides) heroSlides.splice(0, heroSlides.length, ...structuredClone(doc.heroSlides));
